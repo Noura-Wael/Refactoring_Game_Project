@@ -127,13 +127,25 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="..\..\..\..\Desktop\pro 2\pro\main.cpp" />
+    <ClCompile Include="Archer.cpp" />
+    <ClCompile Include="Character.cpp" />
     <ClCompile Include="ConsoleApplication2.cpp" />
+    <ClCompile Include="inventory.cpp" />
+    <ClCompile Include="Mage.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Potion.cpp" />
+    <ClCompile Include="Warrior.cpp" />
+    <ClCompile Include="Weapon.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="..\..\..\..\Desktop\pro 2\pro\Character.h" />
-    <ClInclude Include="..\..\..\..\Desktop\pro 2\pro\inventory.h" />
-    <ClInclude Include="..\..\..\..\Desktop\pro 2\pro\Subclasses.h" />
+    <ClInclude Include="Archer.h" />
+    <ClInclude Include="Character.h" />
+    <ClInclude Include="inventort.h" />
+    <ClInclude Include="Item.h" />
+    <ClInclude Include="Mage.h" />
+    <ClInclude Include="Potion.h" />
+    <ClInclude Include="Warrior.h" />
+    <ClInclude Include="Weapon.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
